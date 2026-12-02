@@ -9,10 +9,37 @@ frontend statis pada **Materi 14 (build produksi dan rilis)**. Versi yang sudah 
 
 Materi lengkap: <https://pahrulirfan.github.io/pwl/>
 
-## Menjalankan
+## Download dan Install
+
+**Yang perlu disiapkan**
+
+| Kebutuhan | Keterangan |
+|---|---|
+| Node.js 22.18 atau lebih baru | Materi memakai Node 24. Cek dengan `node -v`. |
+| Git | Hanya bila memilih cara A. |
+
+**Cara A: `git clone`.**
+
+```bash
+git clone https://github.com/pahrulirfan/vue-mahasiswa.git
+cd vue-mahasiswa
+```
+
+**Cara B: ZIP.** Buka <https://github.com/pahrulirfan/vue-mahasiswa>, klik **Code → Download ZIP**,
+ekstrak, lalu buka terminal di folder hasil ekstrak (`vue-mahasiswa-main`).
+
+**Install dependency:**
 
 ```bash
 npm install
+```
+
+Untuk mengikuti Materi 14, pakai `npm ci` supaya versi paketnya persis sama dengan `package-lock.json`.
+Kalau ingin menyimpan perubahan sendiri di GitHub, klik **Fork** dulu di halaman repository, lalu clone hasil fork itu.
+
+## Menjalankan
+
+```bash
 npm run dev
 ```
 
